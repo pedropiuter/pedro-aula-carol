@@ -19,4 +19,5 @@ def listar_filmes():
     return jsonify(filmes)
 
 if __name__ == "_main_":
-    app.run(port=5001)
+    port = int(os.environ.get("PORT",5000))
+    app.run(host="0.0.0",port=port)
